@@ -1,0 +1,8 @@
+{
+  "name": "PromptLab — 提示词实验室",
+  "description": "专业 AI 提示词工程平台：集智能优化、多维诊断、A/B 对照实验、反向工程、变量模板与资产管理于一体，基于 DeepSeek 官方 API。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
